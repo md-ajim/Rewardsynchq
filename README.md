@@ -349,6 +349,14 @@ DealVerse/
 
 ---
 
+## 🔒 Source Code Ownership & Access Policy
+
+This project is part of my privately owned business portfolio. Its production source code and proprietary business logic are maintained in private repositories and are not publicly available.
+
+Public access is provided to architecture documentation, system design, and technical specifications for evaluation and review.
+
+**Technical Review:** Code walkthroughs are available upon request through supervised screen-sharing. Source code is not available for download, copying, or redistribution.
+
 ## 👨‍💻 Author
 
 **MD AJIM**
