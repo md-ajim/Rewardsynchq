@@ -379,5 +379,3 @@ Barisal, Bangladesh • Open to Global Relocation & Remote Opportunities
 *Django + Next.js cashback platform. Claims above are limited to what the source code does.*
 
 </div>
-# rewardsynchq
-# rewardsynchq
