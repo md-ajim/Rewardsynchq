@@ -36,7 +36,7 @@
 
 ---
 > **Live Product:** [rewardsynchq.com](https://rewardsynchq.com)  
-> **Source Code:** [github.com/md-ajim/DealVerse](https://github.com/md-ajim/DealVerse) *(Private repository *(not publicly accessible; supervised code walkthrough available upon request))*  
+> **Source Code:** [github.com/md-ajim/DealVerse](https://github.com/md-ajim/DealVerse) (Private repository *(not publicly accessible; supervised code walkthrough available upon request)) 
 > **Engineering Lead:** MD Ajim (Full-Stack Engineer & System Architect)
 
 > **Documentation rule for this repository:** every technical claim below is traceable to source. If the code does not do it, it is listed under [Known Gaps](#-known-gaps) instead of being presented as a feature. The numbers in [Verified Scope](#-verified-scope) were measured with the commands in [Verification](#-verification).
