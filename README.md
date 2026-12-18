@@ -34,7 +34,7 @@
 </div>
 
 ---
-> **Live Product:** [rewardsynchq.com](https://rewardsynchq.com)  
+<!-- > **Live Product:** [rewardsynchq.com](https://rewardsynchq.com)  -->
 > **Source Code:** [github.com/md-ajim/DealVerse](https://github.com/md-ajim/DealVerse) (Private repository *(not publicly accessible; supervised code walkthrough available upon request))
 
 > **Engineering Lead:** MD Ajim (Full-Stack Engineer & System Architect)
